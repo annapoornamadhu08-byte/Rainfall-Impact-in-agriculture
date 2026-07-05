@@ -39,24 +39,7 @@ An interactive dashboard was developed using multiple visualizations:
 -   Agricultural productivity is influenced by rainfall as well as
     irrigation, soil quality, and farming practices.
 
-## Tools & Technologies Used
 
--   Microsoft Power BI
--   Power Query
--   DAX (Data Analysis Expressions)
--   CSV Dataset
--   Data Visualization
-
-## Skills Demonstrated
-
--   Data Cleaning and Preprocessing
--   Data Transformation
--   DAX Measure Creation
--   KPI Design
--   Interactive Dashboard Development
--   Data Visualization
--   Business Intelligence Reporting
--   Agricultural Data Analysis
 
 ## Conclusion
 
